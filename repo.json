@@ -1,0 +1,57 @@
+{
+  "repo": "HP-Zhan-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "HP Zhan",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Zhan (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "hp",
+    "zhan"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/HP/Zhan/Zhan 66 Pro 13 G2",
+      "slug": "hp-zhan-66-pro-13-g2-efi",
+      "title_en": "HP Zhan 66 Pro 13 G2",
+      "folder": "HP-Zhan-66-Pro-13-G2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/Zhan/Zhan 66 Pro 15 G3",
+      "slug": "hp-zhan-66-pro-15-g3-efi",
+      "title_en": "HP Zhan 66 Pro 15 G3",
+      "folder": "HP-Zhan-66-Pro-15-G3",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/Zhan/Zhan 66 Pro G1",
+      "slug": "hp-zhan-66-pro-g1-efi",
+      "title_en": "HP Zhan 66 Pro G1",
+      "folder": "HP-Zhan-66-Pro-G1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/Zhan/Zhan 99 Workstation G1-ZBook 15v G5",
+      "slug": "hp-zhan-99-workstation-g1-zbook-15v-g5-efi",
+      "title_en": "HP Zhan 99 Workstation G1-ZBook 15v G5",
+      "folder": "HP-Zhan-99-Workstation-G1-ZBook-15v-G5",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/Zhan/X 13 G2-EliteBook 830 840 850 G6",
+      "slug": "hp-zhan-x-13-g2-elitebook-830-840-850-g6-efi",
+      "title_en": "HP Zhan X 13 G2-EliteBook 830 840 850 G6",
+      "folder": "HP-Zhan-X-13-G2-EliteBook-830-840-850-G6",
+      "version": "1.0.8"
+    }
+  ]
+}
