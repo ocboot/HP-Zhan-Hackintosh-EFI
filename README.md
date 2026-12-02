@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **HP Zhan 66 Pro 13 G2** — [EFI Download](https://github.com/ocboot/HP-Zhan-Hackintosh-EFI/releases/download/latest/HP-Zhan-66-Pro-13-G2-EFI.7z) · [Details](https://ocboot.com/hp-zhan-66-pro-13-g2-efi/)
-- **HP Zhan 66 Pro 15 G3** — [EFI Download](https://github.com/ocboot/HP-Zhan-Hackintosh-EFI/releases/download/latest/HP-Zhan-66-Pro-15-G3-EFI.7z) · [Details](https://ocboot.com/hp-zhan-66-pro-15-g3-efi/)
-- **HP Zhan 66 Pro G1** — [EFI Download](https://github.com/ocboot/HP-Zhan-Hackintosh-EFI/releases/download/latest/HP-Zhan-66-Pro-G1-EFI.7z) · [Details](https://ocboot.com/hp-zhan-66-pro-g1-efi/)
-- **HP Zhan 99 Workstation G1-ZBook 15v G5** — [EFI Download](https://github.com/ocboot/HP-Zhan-Hackintosh-EFI/releases/download/latest/HP-Zhan-99-Workstation-G1-ZBook-15v-G5-EFI.7z) · [Details](https://ocboot.com/hp-zhan-99-workstation-g1-zbook-15v-g5-efi/)
-- **HP Zhan X 13 G2-EliteBook 830 840 850 G6** — [EFI Download](https://github.com/ocboot/HP-Zhan-Hackintosh-EFI/releases/download/latest/HP-Zhan-X-13-G2-EliteBook-830-840-850-G6-EFI.7z) · [Details](https://ocboot.com/hp-zhan-x-13-g2-elitebook-830-840-850-g6-efi/)
+- **HP Zhan 66 Pro 13 G2** — [EFI Download](https://github.com/ocboot/HP-Zhan-Hackintosh-EFI/releases/download/latest/HP-Zhan-66-Pro-13-G2-EFI.7z) · [Details](https://ocboot.com/hp-zhan-66-pro-13-g2-hackintosh-efi/)
+- **HP Zhan 66 Pro 15 G3** — [EFI Download](https://github.com/ocboot/HP-Zhan-Hackintosh-EFI/releases/download/latest/HP-Zhan-66-Pro-15-G3-EFI.7z) · [Details](https://ocboot.com/hp-zhan-66-pro-15-g3-hackintosh-efi/)
+- **HP Zhan 66 Pro G1** — [EFI Download](https://github.com/ocboot/HP-Zhan-Hackintosh-EFI/releases/download/latest/HP-Zhan-66-Pro-G1-EFI.7z) · [Details](https://ocboot.com/hp-zhan-66-pro-g1-hackintosh-efi/)
+- **HP Zhan 99 Workstation G1-ZBook 15v G5** — [EFI Download](https://github.com/ocboot/HP-Zhan-Hackintosh-EFI/releases/download/latest/HP-Zhan-99-Workstation-G1-ZBook-15v-G5-EFI.7z) · [Details](https://ocboot.com/hp-zhan-99-workstation-g1-zbook-15v-g5-hackintosh-efi/)
+- **HP Zhan X 13 G2-EliteBook 830 840 850 G6** — [EFI Download](https://github.com/ocboot/HP-Zhan-Hackintosh-EFI/releases/download/latest/HP-Zhan-X-13-G2-EliteBook-830-840-850-G6-EFI.7z) · [Details](https://ocboot.com/hp-zhan-x-13-g2-elitebook-830-840-850-g6-hackintosh-efi/)
 
 ## Installation Guide
 
